@@ -1,0 +1,85 @@
+.star-rating {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.stars-container {
+  display: flex;
+  gap: 2px;
+}
+
+.star {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: #e5e7eb;
+  padding: 2px;
+  border-radius: 2px;
+}
+
+.star.filled {
+  color: #fbbf24;
+}
+
+.star:hover:not(:disabled) {
+  transform: scale(1.1);
+}
+
+/* Sizes */
+.star-rating.small .star {
+  font-size: 1rem;
+}
+
+.star-rating.medium .star {
+  font-size: 1.5rem;
+}
+
+.star-rating.large .star {
+  font-size: 2rem;
+}
+
+/* Readonly state */
+.star-rating.readonly .star {
+  cursor: default;
+}
+
+.star-rating.readonly .star:hover {
+  transform: none;
+}
+
+/* Interactive hover effects */
+.star-rating.interactive .star:hover {
+  color: #f59e0b;
+}
+
+.rating-value {
+  color: var(--text-secondary);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* Animation for rating changes */
+.star {
+  animation: none;
+}
+
+.star.filled {
+  animation: starFill 0.3s ease-out;
+}
+
+@keyframes starFill {
+  0% {
+    transform: scale(0.8);
+    color: #e5e7eb;
+  }
+  50% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+    color: #fbbf24;
+  }
+}

@@ -1,0 +1,207 @@
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: var(--background-light);
+  padding: 20px;
+}
+
+.auth-card {
+  background: var(--background-white);
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 400px;
+  border: 1px solid var(--border-light);
+}
+
+.auth-card h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: var(--text-primary);
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.register-card {
+  max-width: 500px;
+}
+
+/* High-contrast form elements */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-group label {
+  margin-bottom: 0.75rem;
+  color: var(--text-primary);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.form-group input,
+.form-select {
+  padding: 0.875rem;
+  border: 2px solid var(--border-light);
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background-color: var(--background-white);
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.form-group input::placeholder {
+  color: var(--text-muted);
+  font-weight: 400;
+}
+
+.form-group input:focus,
+.form-select:focus {
+  outline: none;
+  border-color: var(--primary-blue);
+  box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.1);
+}
+
+.form-group input.error {
+  border-color: var(--error-red);
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.1);
+}
+
+/* High-contrast messages */
+.error-message {
+  color: var(--error-red);
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-top: 0.5rem;
+  background-color: rgba(220, 38, 38, 0.05);
+  padding: 0.75rem;
+  border-radius: 6px;
+  border-left: 4px solid var(--error-red);
+}
+
+.success-message {
+  color: var(--success-green);
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-align: center;
+  padding: 0.75rem;
+  background-color: rgba(5, 150, 105, 0.05);
+  border: 1px solid rgba(5, 150, 105, 0.2);
+  border-radius: 6px;
+  border-left: 4px solid var(--success-green);
+}
+
+/* High-contrast buttons */
+.auth-button {
+  background: linear-gradient(135deg, var(--primary-blue), var(--primary-blue-hover));
+  color: white;
+  padding: 1rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 1rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.auth-button:hover:not(:disabled) {
+  background: linear-gradient(135deg, var(--primary-blue-hover), #1e3a8a);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.auth-button:disabled {
+  background: var(--text-muted);
+  cursor: not-allowed;
+  color: white;
+  transform: none;
+  box-shadow: none;
+}
+
+.auth-link {
+  text-align: center;
+  margin-top: 1.5rem;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.auth-link a {
+  color: var(--primary-blue);
+  font-weight: 600;
+}
+
+.auth-link a:hover {
+  color: var(--primary-blue-hover);
+}
+
+/* Role selection with better contrast */
+.role-display {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.25rem;
+  background-color: rgba(29, 78, 216, 0.05);
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  border: 1px solid rgba(29, 78, 216, 0.2);
+}
+
+.role-display strong {
+  color: var(--primary-blue);
+  text-transform: capitalize;
+  font-weight: 700;
+}
+
+.change-role-btn {
+  background: none;
+  border: 2px solid var(--primary-blue);
+  color: var(--primary-blue);
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.change-role-btn:hover {
+  background-color: var(--primary-blue);
+  color: white;
+}
+
+/* Checkbox styling with better contrast */
+.checkbox-group {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+  cursor: pointer;
+  font-weight: 500;
+  padding: 0.5rem;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.checkbox-label:hover {
+  background-color: rgba(29, 78, 216, 0.05);
+}
+
+.checkbox-label input {
+  margin-right: 0.75rem;
+  width: auto;
+  transform: scale(1.2);
+}

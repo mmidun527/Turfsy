@@ -1,0 +1,391 @@
+.owner-booking-card {
+  background: var(--background-white);
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  border: 1px solid var(--border-light);
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.owner-booking-card:hover {
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+  border-color: var(--primary-blue);
+}
+
+.booking-error {
+  padding: 2rem;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+/* Header Section */
+.booking-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 1.5rem;
+  border-bottom: 1px solid var(--border-light);
+  background: var(--background-light);
+}
+
+.booking-info-section {
+  flex: 1;
+}
+
+.turf-basic-info {
+  margin-bottom: 1rem;
+}
+
+.turf-name {
+  color: var(--text-primary);
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 0 0 0.25rem 0;
+}
+
+.booking-date {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin: 0;
+}
+
+.booking-time {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.time-slot {
+  background: rgba(29, 78, 216, 0.1);
+  color: var(--primary-blue);
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.duration {
+  background: rgba(107, 114, 128, 0.1);
+  color: var(--text-muted);
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.booking-status-section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.75rem;
+}
+
+.booking-status {
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.status-confirmed {
+  background: rgba(5, 150, 105, 0.1);
+  color: var(--success-green);
+  border: 1px solid rgba(5, 150, 105, 0.3);
+}
+
+.status-pending {
+  background: rgba(245, 158, 11, 0.1);
+  color: #d97706;
+  border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+.status-cancelled {
+  background: rgba(220, 38, 38, 0.1);
+  color: var(--error-red);
+  border: 1px solid rgba(220, 38, 38, 0.3);
+}
+
+.status-completed {
+  background: rgba(59, 130, 246, 0.1);
+  color: #2563eb;
+  border: 1px solid rgba(59, 130, 246, 0.3);
+}
+
+.booking-amount {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+/* Body Section */
+.booking-card-body {
+  padding: 1.5rem;
+}
+
+.customer-info h4,
+.customer-notes h4,
+.owner-notes h4 {
+  color: var(--text-primary);
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0 0 1rem 0;
+}
+
+.customer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.customer-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.customer-field .label {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.customer-field .value {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.payment-paid {
+  color: var(--success-green);
+}
+
+.payment-pending {
+  color: #d97706;
+}
+
+.payment-failed {
+  color: var(--error-red);
+}
+
+.customer-notes,
+.owner-notes {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border-light);
+}
+
+.customer-notes p,
+.owner-notes p {
+  background: var(--background-light);
+  padding: 1rem;
+  border-radius: 8px;
+  margin: 0;
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+.owner-notes p {
+  background: rgba(29, 78, 216, 0.05);
+  border-left: 4px solid var(--primary-blue);
+}
+
+/* Actions Section */
+.booking-card-actions {
+  padding: 0 1.5rem 1.5rem;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.action-btn {
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.action-btn.secondary {
+  background: var(--background-light);
+  color: var(--text-primary);
+  border: 1px solid var(--border-light);
+}
+
+.action-btn.secondary:hover {
+  border-color: var(--primary-blue);
+  color: var(--primary-blue);
+}
+
+.action-btn.success {
+  background: rgba(5, 150, 105, 0.1);
+  color: var(--success-green);
+  border: 1px solid rgba(5, 150, 105, 0.3);
+}
+
+.action-btn.success:hover:not(:disabled) {
+  background: var(--success-green);
+  color: white;
+}
+
+.action-btn.danger {
+  background: rgba(220, 38, 38, 0.1);
+  color: var(--error-red);
+  border: 1px solid rgba(220, 38, 38, 0.3);
+}
+
+.action-btn.danger:hover:not(:disabled) {
+  background: var(--error-red);
+  color: white;
+}
+
+.action-btn.info {
+  background: rgba(59, 130, 246, 0.1);
+  color: #2563eb;
+  border: 1px solid rgba(59, 130, 246, 0.3);
+}
+
+.action-btn.info:hover:not(:disabled) {
+  background: #2563eb;
+  color: white;
+}
+
+.action-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Action Modal */
+.action-modal {
+  background: var(--background-white);
+  border-radius: 12px;
+  width: 100%;
+  max-width: 500px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.modal-header h3 {
+  color: var(--text-primary);
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: var(--text-muted);
+  padding: 0.5rem;
+}
+
+.modal-body {
+  padding: 1.5rem;
+}
+
+.booking-summary {
+  background: var(--background-light);
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.booking-summary p {
+  margin: 0.5rem 0;
+  color: var(--text-secondary);
+}
+
+.booking-summary .amount {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.notes-section label {
+  display: block;
+  color: var(--text-primary);
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.notes-section textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 2px solid var(--border-light);
+  border-radius: 6px;
+  font-size: 1rem;
+  color: var(--text-primary);
+  background: var(--background-white);
+  resize: vertical;
+}
+
+.notes-section textarea:focus {
+  outline: none;
+  border-color: var(--primary-blue);
+  box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.1);
+}
+
+.modal-actions {
+  padding: 0 1.5rem 1.5rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.modal-actions .action-btn {
+  flex: 1;
+  justify-content: center;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .booking-card-header {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .booking-status-section {
+    align-items: flex-start;
+    width: 100%;
+  }
+  
+  .booking-time {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  
+  .customer-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .booking-card-actions {
+    flex-direction: column;
+  }
+  
+  .action-btn {
+    text-align: center;
+    justify-content: center;
+  }
+  
+  .modal-actions {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,358 @@
+.booking-card {
+  background: var(--background-white);
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  border: 1px solid var(--border-light);
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.booking-card:hover {
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+  border-color: var(--primary-blue);
+}
+
+.booking-card-error {
+  padding: 2rem;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+/* Header Section */
+.booking-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 1.5rem;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.turf-info {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  gap: 1rem;
+}
+
+.turf-image {
+  width: 80px;
+  height: 60px;
+  border-radius: 8px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.turf-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.turf-details {
+  flex: 1;
+}
+
+.turf-name {
+  color: var(--text-primary);
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: 0 0 0.25rem 0;
+}
+
+.turf-location {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  margin: 0 0 0.5rem 0;
+}
+
+.booking-sports {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.sport-tag {
+  background: rgba(29, 78, 216, 0.1);
+  color: var(--primary-blue);
+  padding: 0.2rem 0.5rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.booking-status-section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.5rem;
+}
+
+.booking-status {
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.status-confirmed {
+  background: rgba(5, 150, 105, 0.1);
+  color: var(--success-green);
+  border: 1px solid rgba(5, 150, 105, 0.3);
+}
+
+.status-pending {
+  background: rgba(245, 158, 11, 0.1);
+  color: #d97706;
+  border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+.status-cancelled {
+  background: rgba(220, 38, 38, 0.1);
+  color: var(--error-red);
+  border: 1px solid rgba(220, 38, 38, 0.3);
+}
+
+.status-completed {
+  background: rgba(59, 130, 246, 0.1);
+  color: #2563eb;
+  border: 1px solid rgba(59, 130, 246, 0.3);
+}
+
+.booking-id {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+/* Body Section */
+.booking-card-body {
+  padding: 1.5rem;
+}
+
+.booking-details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.booking-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.booking-detail .label {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.booking-detail .value {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.booking-detail .value.amount {
+  color: var(--success-green);
+  font-size: 1.1rem;
+}
+
+.payment-paid {
+  color: var(--success-green);
+}
+
+.payment-pending {
+  color: #d97706;
+}
+
+.payment-failed {
+  color: var(--error-red);
+}
+
+.booking-notes {
+  background: var(--background-light);
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.booking-timestamps {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  margin-bottom: 1rem;
+}
+
+/* Actions Section */
+.booking-card-actions {
+  padding: 0 1.5rem 1.5rem;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.action-btn {
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.action-btn.secondary {
+  background: var(--background-light);
+  color: var(--text-primary);
+  border: 1px solid var(--border-light);
+}
+
+.action-btn.secondary:hover {
+  border-color: var(--primary-blue);
+  color: var(--primary-blue);
+}
+
+.action-btn.info {
+  background: rgba(59, 130, 246, 0.1);
+  color: #2563eb;
+  border: 1px solid rgba(59, 130, 246, 0.3);
+  cursor: default;
+}
+
+.action-btn.danger {
+  background: rgba(220, 38, 38, 0.1);
+  color: var(--error-red);
+  border: 1px solid rgba(220, 38, 38, 0.3);
+}
+
+.action-btn.danger:hover:not(:disabled) {
+  background: var(--error-red);
+  color: white;
+}
+
+.action-btn.success {
+  background: rgba(5, 150, 105, 0.1);
+  color: var(--success-green);
+  border: 1px solid rgba(5, 150, 105, 0.3);
+  cursor: default;
+}
+
+.action-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Cancel Modal */
+.cancel-modal {
+  background: var(--background-white);
+  border-radius: 12px;
+  width: 100%;
+  max-width: 400px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.modal-header h3 {
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: var(--text-muted);
+  padding: 0.5rem;
+}
+
+.modal-body {
+  padding: 1.5rem;
+}
+
+.modal-body p {
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+}
+
+.cancel-details {
+  background: var(--background-light);
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.cancel-details p {
+  margin: 0.25rem 0;
+  color: var(--text-secondary);
+}
+
+.refund-info {
+  color: #d97706 !important;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.modal-actions {
+  padding: 0 1.5rem 1.5rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.modal-actions .action-btn {
+  flex: 1;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .booking-card-header {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .booking-status-section {
+    align-items: flex-start;
+    width: 100%;
+  }
+  
+  .turf-info {
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+  }
+  
+  .turf-image {
+    width: 100%;
+    height: 120px;
+  }
+  
+  .booking-details-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  
+  .booking-card-actions {
+    flex-direction: column;
+  }
+  
+  .action-btn {
+    text-align: center;
+    justify-content: center;
+  }
+}

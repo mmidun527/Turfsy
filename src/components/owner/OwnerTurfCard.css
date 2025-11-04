@@ -1,0 +1,347 @@
+.owner-turf-card {
+  background: var(--background-white);
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  border: 1px solid var(--border-light);
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.owner-turf-card:hover {
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+  border-color: var(--primary-blue);
+}
+
+.owner-turf-card.inactive {
+  opacity: 0.7;
+  background: #f8f9fa;
+}
+
+/* Header Section */
+.turf-card-header {
+  display: flex;
+  padding: 1.5rem;
+  gap: 1.5rem;
+}
+
+.turf-image-section {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.turf-thumbnail {
+  width: 150px;
+  height: 100px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.turf-status-badge {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+}
+
+.status-indicator {
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.status-indicator.active {
+  background: rgba(5, 150, 105, 0.1);
+  color: var(--success-green);
+  border: 1px solid rgba(5, 150, 105, 0.3);
+}
+
+.status-indicator.inactive {
+  background: rgba(220, 38, 38, 0.1);
+  color: var(--error-red);
+  border: 1px solid rgba(220, 38, 38, 0.3);
+}
+
+.turf-info-section {
+  flex: 1;
+}
+
+.turf-name {
+  color: var(--text-primary);
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem 0;
+}
+
+.turf-location {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  margin: 0 0 1rem 0;
+}
+
+.turf-sports {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.sport-tag {
+  background: rgba(29, 78, 216, 0.1);
+  color: var(--primary-blue);
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.turf-pricing {
+  margin-bottom: 1rem;
+}
+
+.base-price {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-right: 1rem;
+}
+
+.peak-price {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.turf-rating {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.stars {
+  color: #fbbf24;
+  font-size: 1rem;
+}
+
+.rating-text {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+/* Stats Section */
+.turf-stats-section {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+  background: var(--background-light);
+  border-top: 1px solid var(--border-light);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-number {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--primary-blue);
+  margin-bottom: 0.25rem;
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Actions Section */
+.turf-actions {
+  display: flex;
+  gap: 1rem;
+  padding: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.action-btn {
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-align: center;
+}
+
+.action-btn.edit {
+  background: rgba(59, 130, 246, 0.1);
+  color: #2563eb;
+  border: 1px solid rgba(59, 130, 246, 0.3);
+}
+
+.action-btn.edit:hover {
+  background: #2563eb;
+  color: white;
+}
+
+.action-btn.view {
+  background: rgba(107, 114, 128, 0.1);
+  color: #4b5563;
+  border: 1px solid rgba(107, 114, 128, 0.3);
+}
+
+.action-btn.view:hover {
+  background: #4b5563;
+  color: white;
+}
+
+.action-btn.toggle.activate {
+  background: rgba(5, 150, 105, 0.1);
+  color: var(--success-green);
+  border: 1px solid rgba(5, 150, 105, 0.3);
+}
+
+.action-btn.toggle.activate:hover {
+  background: var(--success-green);
+  color: white;
+}
+
+.action-btn.toggle.deactivate {
+  background: rgba(245, 158, 11, 0.1);
+  color: #d97706;
+  border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+.action-btn.toggle.deactivate:hover {
+  background: #d97706;
+  color: white;
+}
+
+.action-btn.delete {
+  background: rgba(220, 38, 38, 0.1);
+  color: var(--error-red);
+  border: 1px solid rgba(220, 38, 38, 0.3);
+}
+
+.action-btn.delete:hover {
+  background: var(--error-red);
+  color: white;
+}
+
+.action-btn.cancel {
+  background: var(--background-light);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-light);
+}
+
+.action-btn.cancel:hover {
+  border-color: var(--border-medium);
+}
+
+.action-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Delete Modal */
+.delete-modal {
+  background: var(--background-white);
+  border-radius: 12px;
+  width: 100%;
+  max-width: 400px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.modal-header h3 {
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: var(--text-muted);
+  padding: 0.5rem;
+}
+
+.modal-body {
+  padding: 1.5rem;
+}
+
+.modal-body p {
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+}
+
+.delete-warning {
+  background: rgba(220, 38, 38, 0.05);
+  padding: 1rem;
+  border-radius: 8px;
+  border-left: 4px solid var(--error-red);
+}
+
+.delete-warning strong {
+  color: var(--text-primary);
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.delete-warning p {
+  color: var(--error-red);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.modal-actions {
+  padding: 0 1.5rem 1.5rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.modal-actions .action-btn {
+  flex: 1;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .turf-card-header {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .turf-thumbnail {
+    width: 100%;
+    height: 150px;
+  }
+  
+  .turf-stats-section {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .turf-actions {
+    flex-direction: column;
+  }
+  
+  .action-btn {
+    text-align: center;
+    justify-content: center;
+  }
+}
